@@ -1,0 +1,3 @@
+Why are you interested in taking DATA602?
+
+I’m interested in taking DATA602 because I want to strengthen my foundations in data science and make sure I have a solid base before moving into more advanced machine learning courses. My background in computer science, projects like building AI-driven platforms, and my internship experience have shown me how important it is to understand data at its core. I see this course as a way to connect theory with practical skills that I can apply across different domains in my master’s journey.
